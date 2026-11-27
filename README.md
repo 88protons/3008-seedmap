@@ -2,7 +2,7 @@
 
 so, basically, a seedmap for [3008](https://www.roblox.com/games/2768379856).
 
-**[Open the map](https://88protons.github.io/3008/)**
+**[Open the map](https://88protons.github.io/3008-seedmap/)**
 
 runs DIRECTLY in the browser!
 
